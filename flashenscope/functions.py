@@ -40,7 +40,7 @@ def live(config=None):
     def video_loop():
         cv2.namedWindow("Video", cv2.WINDOW_NORMAL)
         mmc.startContinuousSequenceAcquisition(1)
-        print("🎥 Live preview started. Close Tk window or press any key in Video window to stop.")
+        print("🎥 Live preview started. Close Tk (feather) window or press any key in Video window to stop.")
 
         try:
             from screeninfo import get_monitors
